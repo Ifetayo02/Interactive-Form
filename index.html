@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="form-container">
+        <form id="registrationForm" novalidate>
+            <h2>Create Account</h2>
+            <p class="subtitle">Join our community today</p>
+
+            <div class="input-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" placeholder="Enter your name" required>
+                <span class="error-message" id="nameError"></span>
+            </div>
+
+            <div class="input-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="email@example.com" required>
+                <span class="error-message" id="emailError"></span>
+            </div>
+
+            <div class="input-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" placeholder="e.g. 08012345678" required>
+                <span class="error-message" id="phoneError"></span>
+            </div>
+
+            <div class="input-group">
+                <label for="password">Password</label>
+                <div class="password-wrapper">
+                    <input type="password" id="password" placeholder="Min. 8 characters" required>
+                </div>
+                <span class="error-message" id="passwordError"></span>
+            </div>
+
+            <button type="submit" id="submitBtn">Sign Up</button>
+        </form>
+
+        <div id="successState" class="hidden">
+            <div class="success-icon">✓</div>
+            <h3>Registration Successful!</h3>
+            <p>Welcome aboard. We're glad to have you.</p>
+        </div>
+    </div>
+</body>
+</html>
+<script src="script.js"></script>
